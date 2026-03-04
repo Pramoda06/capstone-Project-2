@@ -1,0 +1,41 @@
+.pic {
+    text-align: center;
+}
+
+.contact img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding:10px;
+}
+.matter{
+    padding-top:50px;
+}
+#btn{
+    text-align:center;
+}
+.footer{
+    background-color:#212121;
+    color:white;
+    margin: 50px 80px;
+}
+.section{
+    background-color:#C890A7;
+    padding: 20px;                        
+    border-radius: 10px;
+    margin: 50px 80px;  
+}
+#span {
+    background-color:#F3F4F4;
+}
+#cont{
+    background-color:#A35C7A;
+    padding: 20px;                        
+    border-radius: 10px;  
+    margin: 50px 80px;
+}
+#background{
+    background-color:#FBF5E5;
+    margin: 50px 80px;
+}
